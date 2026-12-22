@@ -1,0 +1,15 @@
+node_modules
+.next
+.vercel
+.env*
+*.tsbuildinfo
+next-env.d.ts
+coverage
+.DS_Store
+# Never commit bank data
+*.csv
+*.pdf
+*.xlsx
+!public/sample-ledger.csv
+!public/sample-past-deals.csv
+.release-denylist
